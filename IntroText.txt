@@ -1,0 +1,32 @@
+/**
+ * ================================================================================
+ * HS + CROHN'S DISEASE vs HS-ONLY — STATISTICAL ANALYSIS (JavaScript)
+ * ================================================================================
+ *
+ * STUDY QUESTION:
+ *     Does comorbid Crohn's disease lead to worse Hurley staging in
+ *     Hidradenitis Suppurativa (HS) patients?
+ *
+ * STUDY DESIGN:
+ *     Matched case-control.
+ *     - Cases:    HS + Crohn's patients (n=16)
+ *     - Controls: HS-only patients (n=60), matched on age, sex, smoking status
+ *
+ * HOW TO RUN:
+ *     node HS_Crohns_Analysis_Code_Review.js
+ *
+ *     Requires: hs_crohns_data.json in the same directory (extracted from Excel
+ *     by the companion Python data-extraction script). The JSON contains all
+ *     patient-level data; this script performs ONLY the statistical analysis.
+ *
+ * STATISTICAL METHODS IMPLEMENTED FROM SCRATCH:
+ *     All tests are coded by hand below so the reviewer can inspect every step.
+ *     - Mann-Whitney U test (with normal approximation for p-value)
+ *     - Fisher's exact test (hypergeometric calculation)
+ *     - Chi-square test of independence
+ *     - Point-biserial correlation
+ *     - Logistic regression via iteratively reweighted least squares (IRLS)
+ *     - Woolf logit method for odds ratio confidence intervals
+ *
+ * ================================================================================
+ */

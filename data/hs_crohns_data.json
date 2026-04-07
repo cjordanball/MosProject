@@ -1,0 +1,2323 @@
+{
+  "crohns": [
+    {
+      "age": 23,
+      "sex": "M",
+      "bmi": 28.13,
+      "smoking": 0,
+      "hurley": 3.0,
+      "hurley_raw": "3",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 1,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 2,
+      "comorbidities": {
+        "Obesity": 0,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Oral antibiotics",
+        "Non-TNF biologics",
+        "Topical therapies"
+      ],
+      "group": "HS+Crohns"
+    },
+    {
+      "age": 24,
+      "sex": "F",
+      "bmi": 22.59,
+      "smoking": 0,
+      "hurley": 3.0,
+      "hurley_raw": "3",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 1,
+        "Buttocks": 1,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 3,
+      "comorbidities": {
+        "Obesity": 0,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Oral antibiotics",
+        "TNF-alpha inhibitors",
+        "Corticosteroids",
+        "Non-TNF biologics",
+        "Other adjunctive"
+      ],
+      "group": "HS+Crohns"
+    },
+    {
+      "age": 30,
+      "sex": "F",
+      "bmi": 23.39,
+      "smoking": 0,
+      "hurley": 3.0,
+      "hurley_raw": "3",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 1,
+        "Buttocks": 1,
+        "Breast": 1,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 4,
+      "comorbidities": {
+        "Obesity": 0,
+        "Diabetes": 0,
+        "PCOS": 1,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Oral antibiotics",
+        "Topical therapies",
+        "TNF-alpha inhibitors",
+        "Corticosteroids",
+        "Conventional immunosuppressants"
+      ],
+      "group": "HS+Crohns"
+    },
+    {
+      "age": 35,
+      "sex": "F",
+      "bmi": 49.0,
+      "smoking": 1,
+      "hurley": 1.0,
+      "hurley_raw": "1",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 1,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 1
+      },
+      "n_locations": 3,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 1,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Topical therapies",
+        "Oral antibiotics",
+        "TNF-alpha inhibitors"
+      ],
+      "group": "HS+Crohns"
+    },
+    {
+      "age": 40,
+      "sex": "F",
+      "bmi": 35.3,
+      "smoking": 1,
+      "hurley": 2.0,
+      "hurley_raw": "2",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 0,
+        "Buttocks": 1,
+        "Breast": 1,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 3,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 1,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Non-TNF biologics",
+        "TNF-alpha inhibitors"
+      ],
+      "group": "HS+Crohns"
+    },
+    {
+      "age": 26,
+      "sex": "M",
+      "bmi": 20.42,
+      "smoking": 0,
+      "hurley": 2.0,
+      "hurley_raw": "2",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 1,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 2,
+      "comorbidities": {
+        "Obesity": 0,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Oral antibiotics",
+        "Topical therapies",
+        "TNF-alpha inhibitors",
+        "Corticosteroids",
+        "Other adjunctive"
+      ],
+      "group": "HS+Crohns"
+    },
+    {
+      "age": 24,
+      "sex": "M",
+      "bmi": 25.6,
+      "smoking": 0,
+      "hurley": 1.0,
+      "hurley_raw": "1",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 1,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 1,
+        "Thigh": 1,
+        "Abdomen": 0
+      },
+      "n_locations": 4,
+      "comorbidities": {
+        "Obesity": 0,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Topical therapies",
+        "Oral antibiotics",
+        "TNF-alpha inhibitors"
+      ],
+      "group": "HS+Crohns"
+    },
+    {
+      "age": 60,
+      "sex": "M",
+      "bmi": 27.4,
+      "smoking": 1,
+      "hurley": 1.0,
+      "hurley_raw": "1",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 1,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 1
+      },
+      "med_groups": [
+        "TNF-alpha inhibitors"
+      ],
+      "group": "HS+Crohns"
+    },
+    {
+      "age": 33,
+      "sex": "F",
+      "bmi": 31.33,
+      "smoking": 0,
+      "hurley": 1.5,
+      "hurley_raw": "1-2",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 1,
+        "Abdomen": 0
+      },
+      "n_locations": 2,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "TNF-alpha inhibitors"
+      ],
+      "group": "HS+Crohns"
+    },
+    {
+      "age": 22,
+      "sex": "M",
+      "bmi": 38.4,
+      "smoking": 0,
+      "hurley": 1.0,
+      "hurley_raw": "1",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 1,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Corticosteroids",
+        "Conventional immunosuppressants",
+        "TNF-alpha inhibitors"
+      ],
+      "group": "HS+Crohns"
+    },
+    {
+      "age": 35,
+      "sex": "F",
+      "bmi": 33.4,
+      "smoking": 1,
+      "hurley": 1.0,
+      "hurley_raw": "1",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 1,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 2,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "TNF-alpha inhibitors"
+      ],
+      "group": "HS+Crohns"
+    },
+    {
+      "age": 39,
+      "sex": "F",
+      "bmi": 24.7,
+      "smoking": 0,
+      "hurley": 1.0,
+      "hurley_raw": "1",
+      "locations": {
+        "Axilla": 0,
+        "Groin": 1,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 1,
+      "comorbidities": {
+        "Obesity": 0,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "TNF-alpha inhibitors"
+      ],
+      "group": "HS+Crohns"
+    },
+    {
+      "age": 63,
+      "sex": "F",
+      "bmi": 30.0,
+      "smoking": 2,
+      "hurley": 2.0,
+      "hurley_raw": "2",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 1,
+        "Abdomen": 1
+      },
+      "n_locations": 3,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 1
+      },
+      "med_groups": [
+        "Other adjunctive"
+      ],
+      "group": "HS+Crohns"
+    },
+    {
+      "age": 31,
+      "sex": "F",
+      "bmi": 42.5,
+      "smoking": 1,
+      "hurley": 2.0,
+      "hurley_raw": "2",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 1,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 1,
+        "Thigh": 1,
+        "Abdomen": 1
+      },
+      "n_locations": 5,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Oral antibiotics",
+        "Conventional immunosuppressants",
+        "TNF-alpha inhibitors"
+      ],
+      "group": "HS+Crohns"
+    },
+    {
+      "age": 49,
+      "sex": "F",
+      "bmi": 21.24,
+      "smoking": 2,
+      "hurley": 3.0,
+      "hurley_raw": "3",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 1,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 2,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 1,
+        "PCOS": 1,
+        "HTN": 1,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Non-TNF biologics",
+        "TNF-alpha inhibitors"
+      ],
+      "group": "HS+Crohns"
+    },
+    {
+      "age": 60,
+      "sex": "F",
+      "bmi": 49.0,
+      "smoking": 0,
+      "hurley": 2.0,
+      "hurley_raw": "2",
+      "locations": {
+        "Axilla": 0,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 1
+      },
+      "n_locations": 1,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 1,
+        "PCOS": 0,
+        "HTN": 1,
+        "Dyslipidemia": 1
+      },
+      "med_groups": [
+        "Conventional immunosuppressants"
+      ],
+      "group": "HS+Crohns"
+    }
+  ],
+  "controls": [
+    {
+      "age": 60,
+      "sex": "M",
+      "bmi": 28.48,
+      "smoking_group": "smoker",
+      "hurley": 1.0,
+      "hurley_raw": "1",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 1,
+      "comorbidities": {
+        "Obesity": 0,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 1
+      },
+      "med_groups": [
+        "Oral antibiotics",
+        "Other adjunctive"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "MaleSmokers"
+    },
+    {
+      "age": 60,
+      "sex": "M",
+      "bmi": 38.41,
+      "smoking_group": "smoker",
+      "hurley": 1.0,
+      "hurley_raw": "1",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 1,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 1,
+        "PCOS": 0,
+        "HTN": 1,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Corticosteroids",
+        "Oral antibiotics",
+        "Conventional immunosuppressants",
+        "Other adjunctive"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "MaleSmokers"
+    },
+    {
+      "age": 60,
+      "sex": "M",
+      "bmi": 30.54,
+      "smoking_group": "smoker",
+      "hurley": 3.0,
+      "hurley_raw": "3",
+      "locations": {
+        "Axilla": 0,
+        "Groin": 1,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 1,
+      "comorbidities": {
+        "Obesity": 0,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 1,
+        "Dyslipidemia": 1
+      },
+      "med_groups": [
+        "Oral antibiotics",
+        "Other adjunctive",
+        "TNF-alpha inhibitors"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "MaleSmokers"
+    },
+    {
+      "age": 22,
+      "sex": "M",
+      "bmi": 33.23,
+      "smoking_group": "nonsmoker",
+      "hurley": 2.0,
+      "hurley_raw": "2",
+      "locations": {
+        "Axilla": 0,
+        "Groin": 1,
+        "Buttocks": 1,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 1,
+        "Abdomen": 0
+      },
+      "n_locations": 3,
+      "comorbidities": {
+        "Obesity": 0,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Corticosteroids",
+        "Oral antibiotics",
+        "Topical therapies"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "MaleNonSmokers"
+    },
+    {
+      "age": 22,
+      "sex": "M",
+      "bmi": null,
+      "smoking_group": "nonsmoker",
+      "hurley": 2.0,
+      "hurley_raw": "2",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 1,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 2,
+      "comorbidities": {
+        "Obesity": 0,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [],
+      "group": "HS-Only",
+      "source_sheet": "MaleNonSmokers"
+    },
+    {
+      "age": 23,
+      "sex": "M",
+      "bmi": 20.53,
+      "smoking_group": "nonsmoker",
+      "hurley": 1.0,
+      "hurley_raw": "1",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 1,
+      "comorbidities": {
+        "Obesity": 0,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 1,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Conventional immunosuppressants",
+        "Non-TNF biologics",
+        "Topical therapies"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "MaleNonSmokers"
+    },
+    {
+      "age": 23,
+      "sex": "M",
+      "bmi": 43.07,
+      "smoking_group": "nonsmoker",
+      "hurley": 1.0,
+      "hurley_raw": "1",
+      "locations": {
+        "Axilla": 0,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 0,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 1
+      },
+      "med_groups": [
+        "Corticosteroids",
+        "Oral antibiotics"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "MaleNonSmokers"
+    },
+    {
+      "age": 23,
+      "sex": "M",
+      "bmi": 30.0,
+      "smoking_group": "nonsmoker",
+      "hurley": 1.0,
+      "hurley_raw": "1",
+      "locations": {
+        "Axilla": 0,
+        "Groin": 1,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 1,
+      "comorbidities": {
+        "Obesity": 0,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 1,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Corticosteroids",
+        "Conventional immunosuppressants",
+        "Non-TNF biologics"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "MaleNonSmokers"
+    },
+    {
+      "age": 23,
+      "sex": "M",
+      "bmi": 23.7,
+      "smoking_group": "nonsmoker",
+      "hurley": 2.0,
+      "hurley_raw": "2",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 1,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 2,
+      "comorbidities": {
+        "Obesity": 0,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [],
+      "group": "HS-Only",
+      "source_sheet": "MaleNonSmokers"
+    },
+    {
+      "age": 23,
+      "sex": "M",
+      "bmi": 26.57,
+      "smoking_group": "nonsmoker",
+      "hurley": 2.0,
+      "hurley_raw": "2",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 1,
+        "Buttocks": 1,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 3,
+      "comorbidities": {
+        "Obesity": 0,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Corticosteroids",
+        "Topical therapies"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "MaleNonSmokers"
+    },
+    {
+      "age": 23,
+      "sex": "M",
+      "bmi": 28.78,
+      "smoking_group": "nonsmoker",
+      "hurley": 2.0,
+      "hurley_raw": "2",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 1,
+        "Buttocks": 1,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 3,
+      "comorbidities": {
+        "Obesity": 0,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Corticosteroids",
+        "Oral antibiotics",
+        "Topical therapies"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "MaleNonSmokers"
+    },
+    {
+      "age": 24,
+      "sex": "M",
+      "bmi": 24.1,
+      "smoking_group": "nonsmoker",
+      "hurley": 2.0,
+      "hurley_raw": "2",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 1,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 2,
+      "comorbidities": {
+        "Obesity": 0,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Corticosteroids",
+        "Oral antibiotics",
+        "Topical therapies"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "MaleNonSmokers"
+    },
+    {
+      "age": 24,
+      "sex": "M",
+      "bmi": 22.73,
+      "smoking_group": "nonsmoker",
+      "hurley": 1.0,
+      "hurley_raw": "1",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 1,
+      "comorbidities": {
+        "Obesity": 0,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Corticosteroids"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "MaleNonSmokers"
+    },
+    {
+      "age": 24,
+      "sex": "M",
+      "bmi": 41.32,
+      "smoking_group": "nonsmoker",
+      "hurley": 2.0,
+      "hurley_raw": "2",
+      "locations": {
+        "Axilla": 0,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 1,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 1,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 1,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [],
+      "group": "HS-Only",
+      "source_sheet": "MaleNonSmokers"
+    },
+    {
+      "age": 24,
+      "sex": "M",
+      "bmi": 28.07,
+      "smoking_group": "nonsmoker",
+      "hurley": 2.0,
+      "hurley_raw": "2",
+      "locations": {
+        "Axilla": 0,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 1,
+        "Abdomen": 1
+      },
+      "n_locations": 2,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 1,
+        "PCOS": 0,
+        "HTN": 1,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Oral antibiotics",
+        "Topical therapies",
+        "TNF-alpha inhibitors",
+        "Corticosteroids",
+        "Non-TNF biologics"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "MaleNonSmokers"
+    },
+    {
+      "age": 25,
+      "sex": "M",
+      "bmi": 28.9,
+      "smoking_group": "nonsmoker",
+      "hurley": 2.0,
+      "hurley_raw": "2",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 1,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 2,
+      "comorbidities": {
+        "Obesity": 0,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Corticosteroids",
+        "Oral antibiotics"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "MaleNonSmokers"
+    },
+    {
+      "age": 25,
+      "sex": "M",
+      "bmi": null,
+      "smoking_group": "nonsmoker",
+      "hurley": 1.0,
+      "hurley_raw": "1",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 1,
+      "comorbidities": {
+        "Obesity": 0,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Corticosteroids",
+        "Oral antibiotics"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "MaleNonSmokers"
+    },
+    {
+      "age": 26,
+      "sex": "M",
+      "bmi": 48.82,
+      "smoking_group": "nonsmoker",
+      "hurley": 3.0,
+      "hurley_raw": "3",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 1,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 2,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 1,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Corticosteroids"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "MaleNonSmokers"
+    },
+    {
+      "age": 26,
+      "sex": "M",
+      "bmi": 23.2,
+      "smoking_group": "nonsmoker",
+      "hurley": 1.0,
+      "hurley_raw": "1",
+      "locations": {
+        "Axilla": 0,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 0,
+      "comorbidities": {
+        "Obesity": 0,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Corticosteroids",
+        "Conventional immunosuppressants",
+        "Topical therapies"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "MaleNonSmokers"
+    },
+    {
+      "age": 26,
+      "sex": "M",
+      "bmi": null,
+      "smoking_group": "nonsmoker",
+      "hurley": 2.0,
+      "hurley_raw": "2",
+      "locations": {
+        "Axilla": 0,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 0,
+      "comorbidities": {
+        "Obesity": 0,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Corticosteroids"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "MaleNonSmokers"
+    },
+    {
+      "age": 31,
+      "sex": "F",
+      "bmi": 21.22,
+      "smoking_group": "smoker",
+      "hurley": 1.0,
+      "hurley_raw": "1",
+      "locations": {
+        "Axilla": 0,
+        "Groin": 0,
+        "Buttocks": 1,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 1,
+      "comorbidities": {
+        "Obesity": 0,
+        "Diabetes": 0,
+        "PCOS": 1,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Oral antibiotics",
+        "Other adjunctive"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "FemaleSmokers"
+    },
+    {
+      "age": 31,
+      "sex": "F",
+      "bmi": 34.25,
+      "smoking_group": "smoker",
+      "hurley": 1.0,
+      "hurley_raw": "1",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 1,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 2,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Oral antibiotics"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "FemaleSmokers"
+    },
+    {
+      "age": 31,
+      "sex": "F",
+      "bmi": 30.77,
+      "smoking_group": "smoker",
+      "hurley": 2.0,
+      "hurley_raw": "2",
+      "locations": {
+        "Axilla": 0,
+        "Groin": 1,
+        "Buttocks": 0,
+        "Breast": 1,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 2,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [],
+      "group": "HS-Only",
+      "source_sheet": "FemaleSmokers"
+    },
+    {
+      "age": 35,
+      "sex": "F",
+      "bmi": 42.17,
+      "smoking_group": "smoker",
+      "hurley": 1.0,
+      "hurley_raw": "1",
+      "locations": {
+        "Axilla": 0,
+        "Groin": 1,
+        "Buttocks": 0,
+        "Breast": 1,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 1
+      },
+      "n_locations": 3,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Oral antibiotics"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "FemaleSmokers"
+    },
+    {
+      "age": 35,
+      "sex": "F",
+      "bmi": 38.45,
+      "smoking_group": "smoker",
+      "hurley": 1.0,
+      "hurley_raw": "1",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 1
+      },
+      "n_locations": 2,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 1,
+        "HTN": 1,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [],
+      "group": "HS-Only",
+      "source_sheet": "FemaleSmokers"
+    },
+    {
+      "age": 35,
+      "sex": "F",
+      "bmi": 30.69,
+      "smoking_group": "smoker",
+      "hurley": 1.0,
+      "hurley_raw": "1",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 1
+      },
+      "n_locations": 2,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 1,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Oral antibiotics",
+        "Other adjunctive"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "FemaleSmokers"
+    },
+    {
+      "age": 35,
+      "sex": "F",
+      "bmi": 47.66,
+      "smoking_group": "smoker",
+      "hurley": 1.0,
+      "hurley_raw": "1",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 1,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [],
+      "group": "HS-Only",
+      "source_sheet": "FemaleSmokers"
+    },
+    {
+      "age": 35,
+      "sex": "F",
+      "bmi": 33.79,
+      "smoking_group": "smoker",
+      "hurley": 2.0,
+      "hurley_raw": "2",
+      "locations": {
+        "Axilla": 0,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 0,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 1,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Oral antibiotics",
+        "Topical therapies"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "FemaleSmokers"
+    },
+    {
+      "age": 35,
+      "sex": "F",
+      "bmi": 25.3,
+      "smoking_group": "smoker",
+      "hurley": 1.0,
+      "hurley_raw": "1",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 1,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 1,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Oral antibiotics",
+        "Other adjunctive"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "FemaleSmokers"
+    },
+    {
+      "age": 35,
+      "sex": "F",
+      "bmi": 54.91,
+      "smoking_group": "smoker",
+      "hurley": 2.0,
+      "hurley_raw": "2",
+      "locations": {
+        "Axilla": 0,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 1
+      },
+      "n_locations": 1,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 1,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Oral antibiotics",
+        "Topical therapies"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "FemaleSmokers"
+    },
+    {
+      "age": 35,
+      "sex": "F",
+      "bmi": 36.02,
+      "smoking_group": "smoker",
+      "hurley": 2.0,
+      "hurley_raw": "2",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 1,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 2,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 1,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Oral antibiotics",
+        "Topical therapies"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "FemaleSmokers"
+    },
+    {
+      "age": 35,
+      "sex": "F",
+      "bmi": 30.84,
+      "smoking_group": "smoker",
+      "hurley": 1.0,
+      "hurley_raw": "1",
+      "locations": {
+        "Axilla": 0,
+        "Groin": 1,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 1
+      },
+      "n_locations": 2,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [],
+      "group": "HS-Only",
+      "source_sheet": "FemaleSmokers"
+    },
+    {
+      "age": 40,
+      "sex": "F",
+      "bmi": 33.28,
+      "smoking_group": "smoker",
+      "hurley": 2.0,
+      "hurley_raw": "2",
+      "locations": {
+        "Axilla": 0,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 0,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Corticosteroids",
+        "Oral antibiotics"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "FemaleSmokers"
+    },
+    {
+      "age": 40,
+      "sex": "F",
+      "bmi": 32.16,
+      "smoking_group": "smoker",
+      "hurley": 1.0,
+      "hurley_raw": "1",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 1,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 1,
+        "Abdomen": 1
+      },
+      "n_locations": 4,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [],
+      "group": "HS-Only",
+      "source_sheet": "FemaleSmokers"
+    },
+    {
+      "age": 40,
+      "sex": "F",
+      "bmi": 49.75,
+      "smoking_group": "smoker",
+      "hurley": 3.0,
+      "hurley_raw": "3",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 1,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 1,
+        "Abdomen": 0
+      },
+      "n_locations": 3,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Oral antibiotics",
+        "Other adjunctive",
+        "Topical therapies"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "FemaleSmokers"
+    },
+    {
+      "age": 40,
+      "sex": "F",
+      "bmi": 36.81,
+      "smoking_group": "smoker",
+      "hurley": 1.0,
+      "hurley_raw": "1",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 1,
+        "Abdomen": 0
+      },
+      "n_locations": 2,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 1,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 1
+      },
+      "med_groups": [
+        "Corticosteroids",
+        "Oral antibiotics",
+        "Other adjunctive"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "FemaleSmokers"
+    },
+    {
+      "age": 40,
+      "sex": "F",
+      "bmi": 43.92,
+      "smoking_group": "smoker",
+      "hurley": 1.0,
+      "hurley_raw": "1",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 1,
+        "Buttocks": 0,
+        "Breast": 1,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 3,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 1,
+        "HTN": 1,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Oral antibiotics",
+        "Other adjunctive"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "FemaleSmokers"
+    },
+    {
+      "age": 40,
+      "sex": "F",
+      "bmi": 23.1,
+      "smoking_group": "smoker",
+      "hurley": 2.0,
+      "hurley_raw": "2",
+      "locations": {
+        "Axilla": 0,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 0,
+      "comorbidities": {
+        "Obesity": 0,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Oral antibiotics"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "FemaleSmokers"
+    },
+    {
+      "age": 49,
+      "sex": "F",
+      "bmi": 41.33,
+      "smoking_group": "smoker",
+      "hurley": 1.0,
+      "hurley_raw": "1",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 1,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 1,
+        "PCOS": 0,
+        "HTN": 1,
+        "Dyslipidemia": 1
+      },
+      "med_groups": [
+        "Oral antibiotics"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "FemaleSmokers"
+    },
+    {
+      "age": 49,
+      "sex": "F",
+      "bmi": 31.8,
+      "smoking_group": "smoker",
+      "hurley": 2.0,
+      "hurley_raw": "2",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 1,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 2,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 1,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Oral antibiotics",
+        "Other adjunctive"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "FemaleSmokers"
+    },
+    {
+      "age": 49,
+      "sex": "F",
+      "bmi": 40.2,
+      "smoking_group": "smoker",
+      "hurley": 1.0,
+      "hurley_raw": "1",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 1,
+        "Abdomen": 1
+      },
+      "n_locations": 3,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 1,
+        "HTN": 1,
+        "Dyslipidemia": 1
+      },
+      "med_groups": [
+        "Corticosteroids",
+        "Other adjunctive",
+        "Topical therapies"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "FemaleSmokers"
+    },
+    {
+      "age": 49,
+      "sex": "F",
+      "bmi": 43.06,
+      "smoking_group": "smoker",
+      "hurley": 2.0,
+      "hurley_raw": "2",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 1,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 1,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Corticosteroids",
+        "Oral antibiotics"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "FemaleSmokers"
+    },
+    {
+      "age": 49,
+      "sex": "F",
+      "bmi": 35.66,
+      "smoking_group": "smoker",
+      "hurley": 1.0,
+      "hurley_raw": "1",
+      "locations": {
+        "Axilla": 0,
+        "Groin": 1,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 1,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 1
+      },
+      "med_groups": [],
+      "group": "HS-Only",
+      "source_sheet": "FemaleSmokers"
+    },
+    {
+      "age": 63,
+      "sex": "F",
+      "bmi": 32.12,
+      "smoking_group": "smoker",
+      "hurley": 2.0,
+      "hurley_raw": "2",
+      "locations": {
+        "Axilla": 0,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 1,
+        "Abdomen": 0
+      },
+      "n_locations": 1,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 1,
+        "Dyslipidemia": 1
+      },
+      "med_groups": [
+        "Oral antibiotics",
+        "TNF-alpha inhibitors"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "FemaleSmokers"
+    },
+    {
+      "age": 24,
+      "sex": "F",
+      "bmi": 32.7,
+      "smoking_group": "nonsmoker",
+      "hurley": 1.0,
+      "hurley_raw": "1",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 1,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 2,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Oral antibiotics"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "FemaleNonSmokers"
+    },
+    {
+      "age": 24,
+      "sex": "F",
+      "bmi": 44.3,
+      "smoking_group": "nonsmoker",
+      "hurley": 2.0,
+      "hurley_raw": "2",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 1,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 2,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 1,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Oral antibiotics"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "FemaleNonSmokers"
+    },
+    {
+      "age": 24,
+      "sex": "F",
+      "bmi": 51.58,
+      "smoking_group": "nonsmoker",
+      "hurley": 1.0,
+      "hurley_raw": "1",
+      "locations": {
+        "Axilla": 0,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 0,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 1,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Oral antibiotics",
+        "Topical therapies"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "FemaleNonSmokers"
+    },
+    {
+      "age": 24,
+      "sex": "F",
+      "bmi": 38.41,
+      "smoking_group": "nonsmoker",
+      "hurley": 1.0,
+      "hurley_raw": "1",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 1,
+        "Abdomen": 0
+      },
+      "n_locations": 2,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 1,
+        "Dyslipidemia": 1
+      },
+      "med_groups": [],
+      "group": "HS-Only",
+      "source_sheet": "FemaleNonSmokers"
+    },
+    {
+      "age": 24,
+      "sex": "F",
+      "bmi": 32.28,
+      "smoking_group": "nonsmoker",
+      "hurley": 2.0,
+      "hurley_raw": "2",
+      "locations": {
+        "Axilla": 0,
+        "Groin": 1,
+        "Buttocks": 0,
+        "Breast": 1,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 2,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Oral antibiotics",
+        "Topical therapies"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "FemaleNonSmokers"
+    },
+    {
+      "age": 24,
+      "sex": "F",
+      "bmi": 41.63,
+      "smoking_group": "nonsmoker",
+      "hurley": 1.0,
+      "hurley_raw": "1",
+      "locations": {
+        "Axilla": 0,
+        "Groin": 1,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 1,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Oral antibiotics"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "FemaleNonSmokers"
+    },
+    {
+      "age": 30,
+      "sex": "F",
+      "bmi": 48.06,
+      "smoking_group": "nonsmoker",
+      "hurley": 2.0,
+      "hurley_raw": "2",
+      "locations": {
+        "Axilla": 0,
+        "Groin": 1,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 1,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Oral antibiotics",
+        "Topical therapies"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "FemaleNonSmokers"
+    },
+    {
+      "age": 30,
+      "sex": "F",
+      "bmi": 31.76,
+      "smoking_group": "nonsmoker",
+      "hurley": 1.0,
+      "hurley_raw": "1",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 1,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Oral antibiotics"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "FemaleNonSmokers"
+    },
+    {
+      "age": 30,
+      "sex": "F",
+      "bmi": 26.31,
+      "smoking_group": "nonsmoker",
+      "hurley": 2.0,
+      "hurley_raw": "2",
+      "locations": {
+        "Axilla": 0,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 0,
+      "comorbidities": {
+        "Obesity": 0,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Oral antibiotics",
+        "TNF-alpha inhibitors",
+        "Conventional immunosuppressants",
+        "Non-TNF biologics",
+        "Other adjunctive"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "FemaleNonSmokers"
+    },
+    {
+      "age": 33,
+      "sex": "F",
+      "bmi": 28.59,
+      "smoking_group": "nonsmoker",
+      "hurley": 1.0,
+      "hurley_raw": "1",
+      "locations": {
+        "Axilla": 0,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 1,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 1,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [],
+      "group": "HS-Only",
+      "source_sheet": "FemaleNonSmokers"
+    },
+    {
+      "age": 33,
+      "sex": "F",
+      "bmi": 45.72,
+      "smoking_group": "nonsmoker",
+      "hurley": 3.0,
+      "hurley_raw": "3",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 1,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 2,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Oral antibiotics"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "FemaleNonSmokers"
+    },
+    {
+      "age": 33,
+      "sex": "F",
+      "bmi": 46.0,
+      "smoking_group": "nonsmoker",
+      "hurley": 2.0,
+      "hurley_raw": "2",
+      "locations": {
+        "Axilla": 0,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 1,
+        "Abdomen": 0
+      },
+      "n_locations": 1,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Oral antibiotics",
+        "Topical therapies"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "FemaleNonSmokers"
+    },
+    {
+      "age": 33,
+      "sex": "F",
+      "bmi": 39.22,
+      "smoking_group": "nonsmoker",
+      "hurley": 1.0,
+      "hurley_raw": "1",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 1,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Oral antibiotics"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "FemaleNonSmokers"
+    },
+    {
+      "age": 33,
+      "sex": "F",
+      "bmi": 58.18,
+      "smoking_group": "nonsmoker",
+      "hurley": 1.0,
+      "hurley_raw": "1",
+      "locations": {
+        "Axilla": 1,
+        "Groin": 1,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 2,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 0,
+        "PCOS": 1,
+        "HTN": 1,
+        "Dyslipidemia": 0
+      },
+      "med_groups": [
+        "Oral antibiotics"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "FemaleNonSmokers"
+    },
+    {
+      "age": 60,
+      "sex": "F",
+      "bmi": 34.28,
+      "smoking_group": "nonsmoker",
+      "hurley": 2.0,
+      "hurley_raw": "2",
+      "locations": {
+        "Axilla": 0,
+        "Groin": 1,
+        "Buttocks": 0,
+        "Breast": 0,
+        "Chest": 0,
+        "Thigh": 0,
+        "Abdomen": 0
+      },
+      "n_locations": 1,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 1,
+        "PCOS": 1,
+        "HTN": 1,
+        "Dyslipidemia": 1
+      },
+      "med_groups": [
+        "Non-TNF biologics"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "FemaleNonSmokers"
+    },
+    {
+      "age": 60,
+      "sex": "F",
+      "bmi": 44.89,
+      "smoking_group": "nonsmoker",
+      "hurley": 2.0,
+      "hurley_raw": "2",
+      "locations": {
+        "Axilla": 0,
+        "Groin": 0,
+        "Buttocks": 0,
+        "Breast": 1,
+        "Chest": 0,
+        "Thigh": 1,
+        "Abdomen": 0
+      },
+      "n_locations": 2,
+      "comorbidities": {
+        "Obesity": 1,
+        "Diabetes": 1,
+        "PCOS": 0,
+        "HTN": 0,
+        "Dyslipidemia": 1
+      },
+      "med_groups": [
+        "Oral antibiotics"
+      ],
+      "group": "HS-Only",
+      "source_sheet": "FemaleNonSmokers"
+    }
+  ]
+}
